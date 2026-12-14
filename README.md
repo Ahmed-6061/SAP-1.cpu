@@ -59,19 +59,19 @@ This enhanced implementation features a fully functional hardwired control unit,
 
 I made videos explaining the SAP-1 CPU and how to simulate it.
 
-- Auto Code Loading (`khalid_sap1_auto.circ`): https://youtu.be/vwInhCTQctg  
-- Manual Code Loading (`khalid_sap1_manual.circ`): https://youtu.be/PrJcHA_dC8Q
+- Auto Code Loading (`auto.circ`): https://youtu.be/vwInhCTQctg  
+- Manual Code Loading (`manual.circ`): https://youtu.be/PrJcHA_dC8Q
 
 ---
 
 <a id="final-circuits"></a>
 ## Final Circuits
 
-- **Auto Code Loading (`khalid_sap1_auto.circ`)**
+- **Auto Code Loading (`auto.circ`)**
   
   ![Main Control Unit](khalid_sap1_img/khalid_sap1_auto.png)
 
-- **Manual Code Loading (`khalid_sap1_manual.circ`)**
+- **Manual Code Loading (`manual.circ`)**
    
   ![Main Control Unit](khalid_sap1_img/khalid_sap1_main.png)
 
@@ -255,7 +255,7 @@ This cycle repeats automatically for each instruction until a `HLT` instruction 
 ---
 
 <a id="run-auto"></a>
-## Run the CPU — Auto Mode (`khalid_sap1_auto.circ`)
+## Run the CPU — Auto Mode (`auto.circ`)
 
 Follow these steps to load your ROM-based program and run the automated simulation:
 
@@ -303,7 +303,7 @@ Follow these steps to load your ROM-based program and run the automated simulati
 ---
 
 <a id="run-manual"></a>
-## Run the CPU — Manual Mode (`khalid_sap1_manual.circ`)
+## Run the CPU — Manual Mode (`manual.circ`)
 
 Follow these steps to load your circuit, program the RAM, and run the automated simulation:
 
