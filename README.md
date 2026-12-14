@@ -141,7 +141,7 @@ The control unit is implemented using combinational logic (AND, OR, NOT gates) a
 - **Control Matrix (Logic Gates):** The network of AND and OR gates that takes the T-state signals from the State Counter and the instruction signals from the Opcode Decoder as inputs. Its outputs are the various control pins that govern data flow and operations across the CPU.
 
 <a id="control-auto"></a>
-### Control Signals — Auto Mode (`khalid_sap1_auto.circ`)
+### Control Signals — Auto Mode (`auto.circ`)
 
 The following Boolean equations define when each control pin is activated (goes HIGH). These are implemented directly using AND and OR gates in the Control Matrix. `cpu_mode` is `NOT(debug)`, ensuring automated operation only when `debug` is OFF.
 
@@ -162,7 +162,7 @@ The following Boolean equations define when each control pin is activated (goes 
 - `jmp_en = (T3 AND isJMP) AND cpu_mode AND (NOT l2)`
 
 <a id="control-manual"></a>
-### Control Signals — Manual Mode (`khalid_sap1_manual.circ`)
+### Control Signals — Manual Mode (`manual.circ`)
 
 - `pc_out_final = T1 AND cpu_mode`
 - `mar_in_en_final = (T1 AND cpu_mode) OR ((T4 AND isLDA) AND cpu_mode) OR ((T4 AND isLDB) AND cpu_mode) OR ((T4 AND isSTA) AND cpu_mode) OR (mar_in_en_manual AND debug)`
